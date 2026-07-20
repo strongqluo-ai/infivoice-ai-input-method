@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows10.0.19041.0</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <PlatformTarget>x64</PlatformTarget>
+    <AssemblyName>VoiceInput</AssemblyName>
+    <RootNamespace>VoiceInput.Windows</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Product>Infivoice AI Input Method</Product>
+    <Title>Infivoice AI Input Method</Title>
+    <Description>Private, offline push-to-talk voice input for Windows.</Description>
+    <Authors>Strong Luo</Authors>
+    <Copyright>Copyright © 2026 Strong Luo</Copyright>
+    <Version>0.1.0</Version>
+    <PackageProjectUrl>https://github.com/strongqluo-ai/infivoice-ai-input-method</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/strongqluo-ai/infivoice-ai-input-method.git</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\VoiceInput.Core\VoiceInput.Core.csproj" />
+    <PackageReference Include="NAudio" Version="2.3.0" />
+    <PackageReference Include="org.k2fsa.sherpa.onnx" Version="1.13.4" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="Models\README.md" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="Models\sensevoice-small-int8\model.int8.onnx;Models\sensevoice-small-int8\tokens.txt;Models\sensevoice-small-int8\MODEL_LICENSE;Models\sensevoice-small-int8\manifest.json"
+             CopyToOutputDirectory="PreserveNewest" Condition="Exists('Models\sensevoice-small-int8\manifest.json')" />
+    <Content Include="..\..\THIRD-PARTY-NOTICES.md" Link="THIRD-PARTY-NOTICES.md" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

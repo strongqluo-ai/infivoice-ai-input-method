@@ -1,0 +1,37 @@
+name: Feature request
+description: Propose a focused improvement to Infivoice
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What voice-input workflow is difficult today, and for whom?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+      description: Describe observable behavior rather than only an implementation technology.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+    validations:
+      required: true
+  - type: checkboxes
+    id: constraints
+    attributes:
+      label: Project constraints
+      options:
+        - label: I considered offline operation and user privacy.
+          required: true
+        - label: I considered foreground-window safety and Windows permission boundaries.
+          required: true
+        - label: I searched existing issues and the roadmap.
+          required: true

@@ -1,0 +1,66 @@
+name: Bug report
+description: Report a reproducible Infivoice problem
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug. Do not upload recordings, private transcripts, credentials, or unredacted logs. Security vulnerabilities must be reported privately through the Security tab.
+  - type: input
+    id: version
+    attributes:
+      label: Infivoice version or commit
+      placeholder: 0.1.0 or a Git commit SHA
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      placeholder: Windows 11 24H2 x64
+    validations:
+      required: true
+  - type: input
+    id: target
+    attributes:
+      label: Target application and privilege level
+      placeholder: Notepad, normal permission
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction steps
+      description: Provide the smallest reliable sequence, including shortcut and microphone selection when relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Privacy-safe diagnostics
+      description: Paste only redacted state, timing, and error-code lines. Do not include full transcripts.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I searched existing issues for this problem.
+          required: true
+        - label: I removed recordings, private transcripts, credentials, and personal data.
+          required: true
+        - label: This is not a security vulnerability.
+          required: true
