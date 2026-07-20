@@ -51,6 +51,6 @@
 **Files:** Git metadata and GitHub repository settings only
 
 - [x] Confirm `strongqluo-ai/infivoice-ai-input-method` does not contain unrelated work.
-- [ ] Stage reviewed files, rename the branch to `main`, and create the initial commit.
-- [ ] Create the public GitHub repository, push `main`, and configure its description and topics.
-- [ ] Verify public visibility, MIT license detection, default branch, remote commit, and initial CI success.
+- [x] Stage reviewed files, rename the branch to `main`, and create the initial commit.
+- [x] Create the public GitHub repository, push `main`, and configure its description and topics.
+- [x] Verify public visibility, MIT license detection, default branch, remote commit, and initial CI success.
