@@ -25,7 +25,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\VoiceInput.Core\VoiceInput.Core.csproj" />
-    <PackageReference Include="NAudio" Version="2.3.0" />
+    <PackageReference Include="NAudio" Version="2.4.0" />
     <PackageReference Include="org.k2fsa.sherpa.onnx" Version="1.13.4" />
   </ItemGroup>
 
